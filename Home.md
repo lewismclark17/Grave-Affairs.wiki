@@ -2,6 +2,8 @@ Welcome to the Grave-Affairs wiki!
 
 [Aesthetic locations and puzzles](https://github.com/lewismclark17/Grave-Affairs/wiki/Aesthetic-locations-and-puzzles)
 
+[Setting and story](https://github.com/lewismclark17/Grave-Affairs/wiki/Setting-and-story)
+
 [Game Design](https://github.com/lewismclark17/Grave-Affairs/wiki/Game-Design)
 
 [Style Guide](https://github.com/lewismclark17/Grave-Affairs/blob/main/style_guide.pdf)
