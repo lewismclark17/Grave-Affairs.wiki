@@ -15,3 +15,5 @@ Welcome to the Grave-Affairs wiki!
 [Colour Palette](https://github.com/lewismclark17/Grave-Affairs/blob/main/colour_palette.pdf)
 
 [Game Assets](https://github.com/lewismclark17/Grave-Affairs/wiki/Game-Assets)
+
+[Naming standards](https://github.com/lewismclark17/Grave-Affairs/wiki/Naming-standards)
