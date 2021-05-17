@@ -17,3 +17,5 @@ Welcome to the Grave-Affairs wiki!
 [Game Assets](https://github.com/lewismclark17/Grave-Affairs/wiki/Game-Assets)
 
 [Naming standards](https://github.com/lewismclark17/Grave-Affairs/wiki/Naming-standards)
+
+[Coding standards](https://github.com/lewismclark17/Grave-Affairs/wiki/Coding-standards)
