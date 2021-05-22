@@ -1,1 +1,12 @@
-Here is the page for aesthetic locations and puzzles [for kris to fill]
+## Level #1
+Synopsis
+Introductory Material
+Cut scene? Mission briefing?
+
+Objectives
+Physical Description
+Map
+Critical Path
+Encounters
+Level Walkthrough
+Closing Material
