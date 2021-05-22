@@ -4,9 +4,9 @@ Welcome to the Grave-Affairs wiki!
 
 [Gameplay and Mechanics](https://github.com/lewismclark17/Grave-Affairs/wiki/Gameplay-and-Mechanics)
 
-[Setting and story](https://github.com/lewismclark17/Grave-Affairs/wiki/Setting-and-story)
-
 [Game Levels](https://github.com/lewismclark17/Grave-Affairs/wiki/Game-Levels)
+
+[Setting and story](https://github.com/lewismclark17/Grave-Affairs/wiki/Setting-and-story)
 
 [Aesthetics of the characters](https://github.com/lewismclark17/Grave-Affairs/wiki/Aesthetics-of-the-characters)
 
