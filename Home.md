@@ -1,20 +1,20 @@
 Welcome to the Grave-Affairs wiki!
 
-[Aesthetic locations and puzzles](https://github.com/lewismclark17/Grave-Affairs/wiki/Aesthetic-locations-and-puzzles)
-
-[Aesthetics of the characters](https://github.com/lewismclark17/Grave-Affairs/wiki/Aesthetics-of-the-characters)
-
-[Setting and story](https://github.com/lewismclark17/Grave-Affairs/wiki/Setting-and-story)
-
 [Game Design](https://github.com/lewismclark17/Grave-Affairs/wiki/Game-Design)
 
 [Players and character mechanics](https://github.com/lewismclark17/Grave-Affairs/wiki/Players-and-a-character-mechanics)
 
+[Setting and story](https://github.com/lewismclark17/Grave-Affairs/wiki/Setting-and-story)
+
+[Aesthetic locations and puzzles](https://github.com/lewismclark17/Grave-Affairs/wiki/Aesthetic-locations-and-puzzles)
+
+[Aesthetics of the characters](https://github.com/lewismclark17/Grave-Affairs/wiki/Aesthetics-of-the-characters)
+
+[Game Assets](https://github.com/lewismclark17/Grave-Affairs/wiki/Game-Assets)
+
 [Style Guide](https://github.com/lewismclark17/Grave-Affairs/blob/main/style_guide.pdf)
 
 [Colour Palette](https://github.com/lewismclark17/Grave-Affairs/blob/main/colour_palette.pdf)
-
-[Game Assets](https://github.com/lewismclark17/Grave-Affairs/wiki/Game-Assets)
 
 [Naming standards](https://github.com/lewismclark17/Grave-Affairs/wiki/Naming-standards)
 
