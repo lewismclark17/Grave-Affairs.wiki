@@ -2,7 +2,7 @@ Welcome to the Grave-Affairs wiki!
 
 [Game Design](https://github.com/lewismclark17/Grave-Affairs/wiki/Game-Design)
 
-[Players and character mechanics](https://github.com/lewismclark17/Grave-Affairs/wiki/Players-and-a-character-mechanics)
+[Gameplay and Mechanics](https://github.com/lewismclark17/Grave-Affairs/wiki/Gameplay-and-Mechanics)
 
 [Setting and story](https://github.com/lewismclark17/Grave-Affairs/wiki/Setting-and-story)
 
