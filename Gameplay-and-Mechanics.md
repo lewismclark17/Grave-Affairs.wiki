@@ -48,25 +48,30 @@ Failing to complete the tasks will result game over.
 ## Physics
 >How does the physical universe work?
 ## Movement
+ >description of 
 ### General Movement
 ### Other Movement
 
 ## Objects
+>How does one interact with objects?
 ### Picking up Objects
+
 ### Moving Objects
 
 ## Actions
 >including whatever switches and buttons, are used, interacting with objects, and what means of communication are used.
-### Switches and Buttons (Semester 2?)
 ### Picking Up, Carrying and Dropping
+> How player picks up dead bodies. (it's a Snap-on effect)
 
 
-## Screen Flow (Insert image here)
+## Screen Flow
+> (Insert image here)
 >A graphical description of how each screen is related to every other and a description of the purpose of each screen.
 #### Screen Flow Chart:
 *Centre -> Top right corner -> Bottom right corner -> Left half of the screen
 
-#### Screen Descriptions (Pretty sure this is wrong but-)
+#### Screen Descriptions
+> (Pretty sure this is wrong but-)
 * Centre: Mission brief.
 * Top right: Countdown timer.
 * Bottom right: Progress bar.
@@ -75,7 +80,8 @@ Failing to complete the tasks will result game over.
 #### Options Screen
 > [WIP]
 
-## Game Options [Semester 2]
+## Game Options 
+>[Semester 2]
 
 > What are the options and how do they affect game play and mechanics?
 * Graphics:
@@ -85,17 +91,20 @@ Failing to complete the tasks will result game over.
 > - Music / SFX / Master volume control. - Allowing players to customise how loud the game audio should be.
 
 
-## Replay and Saving [Semester 2?]
+## Replay and Saving
+> [Semester 2?]
 #### Replay
 >replay value? 
 * Quick and short party game session with family.
 
-#### Saving [Semester 2]
+#### Saving
+> [Semester 2]
 > Allow multiple save files for different playthroughs?
 * Process should only be saved after each successful level completion.
 * Players should be able to restart from the beginning of the level.
 
 
-## Easter Eggs [Semester 2]
+## Easter Eggs
+> [Semester 2]
 * Dragon Slayer - Berserk
 * Transistor - Transistor
