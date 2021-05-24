@@ -1,12 +1,17 @@
-Players and character mechanics
+Players and character mechanics [Here's to a major list of basic English to edit on Thursday?]
 
 ## Game progression
 >Player must complete all assigned tasks before progressing onto next level.
-Failing to complete the tasks will result game over.
+Failing to complete the tasks will result game over. 
 
 ## Mission/challenge structure
+>Basic body disposal/ special disposal requirements.
+*Standard mission:
+*
 
-## Puzzle structure
+## Puzzle structure [Semester 2 WIP)
+> Locating all the necessary things required for special burials.
+> body placement/ priorities.
 
 ## Objectives
 >(Objective of game..?)
@@ -22,11 +27,22 @@ Main objective:
 * Player -> read notes from noticeboard for task prompt -> grab dead body from designated area-> fulfil any tasks required for burial -> bring body into graveyard -> dig up burial plot and bury the body -> Add decoration/anything else left to fulfil the task.
 > If body requires cremation, then: bring body to furnace -> prep body for cremation -> cremate.
 
-### Spawning pests.etc
-> [Semester 2 WIP]
 
 ## Mechanics
 > What are the rules to the game, both implicit and explicit. This is the model of the universe that the game works under. Think of it as a simulation of a world, how do all the pieces interact? This actually can be a very large section.
+
+[Most important -> least important]
+*Player navigation: There should be more than one way to complete a goal.
+*Player interaction: Player should be able to experiment with the game mechanics. (Corpse basketball with ragdoll physics?)
+*Player visibility: Players should be to see where they are on the map.
+
+*Body disposal: There should be multiple ways to get rid of the body/queue to complete the level.
+*Body decay: Must get rid of body before decay sets in or it will attract pests.
+*Body storage: There should be a way to delay the decay timer.
+*Pest control: Preventable by proper body disposal...?
+*Disease control: Players should be able to use herbs/potions to heal from pest/disease damage.
+*Win/fail state:
+
 
 ## Physics
 >How does the physical universe work?
@@ -40,40 +56,45 @@ Main objective:
 
 ## Actions
 >including whatever switches and buttons, are used, interacting with objects, and what means of communication are used.
-### Switches and Buttons
+### Switches and Buttons (Semester 2?)
 ### Picking Up, Carrying and Dropping
-### Communication
-> [WIP] Emote -> Popup status icons to show what task the player is doing. And/or type of status effect they are under.
-### Reading
-> Popup HUD that displays instructions for 
 
 
-## Screen Flow
+## Screen Flow (Insert image here)
 >A graphical description of how each screen is related to every other and a description of the purpose of each screen.
-### Screen Flow Chart?? (Graphical description of how each screen is related to every other ones?)
-### Screen Descriptions?? (Purpose of each screen)
-### Options Screen
+#### Screen Flow Chart:
+*Centre -> Top right corner -> Bottom right corner -> Left half of the screen
 
-## Game Options
+#### Screen Descriptions (Pretty sure this is wrong but-)
+* Centre: Mission brief.
+* Top right: Countdown timer.
+* Bottom right: Progress bar.
+* Left half
+
+#### Options Screen
+#### *
+
+## Game Options [Semester 2]
 > What are the options and how do they affect game play and mechanics?
+* Graphics:
+ * Resolution scaling
+ * Windowed/ Full screen mode.
+* Sound:
+ *Music / SFX / Master volume control.
+*
 
 ## Replay and Saving
-### Replay
+#### Replay
 >replay value? 
+
 * Experimenting with new loadouts and methods of completing the same tasks with more efficiency.
 * Quick and short party game session with family [Reword for later]
-### Saving
+
+#### Saving
+
 *Multiple save files for different progress?
 *[Semester 2 idea] -> Cosmetics gained from achievements are kept even after file wipe?
->Hardcore mode that could wipe save on game over screen?
 
-## Cheats and Easter Eggs (Semester 2 content)
-### Cheats
-> [To be added]
-### Easter Eggs
+## Easter Eggs [Semester 2]
 * Dragon Slayer - Berserk
 * Transistor - Transistor
->Planned Easter eggs:
-* Dragon age
-* Portal
-* Dishonored..?
