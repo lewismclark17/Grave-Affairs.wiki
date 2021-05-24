@@ -5,17 +5,18 @@ Players and character mechanics [Here's to a major list of basic English to edit
 Failing to complete the tasks will result game over. 
 
 ## Mission/challenge structure
->Basic body disposal/ special disposal requirements.
-*Standard mission:
+> Basic body disposal/ special disposal requirements.
+* Standard mission:
 *
 
 ## Puzzle structure [Semester 2 WIP)
 > Locating all the necessary things required for special burials.
-> body placement/ priorities.
+> body placement/ priorities...?
 
 ## Objectives
 >(Objective of game..?)
-Main objective:
+
+##Main objective:
 *Bury or cremate the dead according to their individual needs.
 *Finish all tasks before the timer runs out.
 *Make sure there's no backlog or there would be fail-state consequences.
@@ -72,28 +73,28 @@ Main objective:
 * Left half
 
 #### Options Screen
-#### *
+> [WIP]
 
 ## Game Options [Semester 2]
+
 > What are the options and how do they affect game play and mechanics?
 * Graphics:
- * Resolution scaling
- * Windowed/ Full screen mode.
+> - Resolution scaling
+> - Windowed/ Full screen mode.
 * Sound:
- *Music / SFX / Master volume control.
-*
+> - Music / SFX / Master volume control. - Allowing players to customise how loud the game audio should be.
 
-## Replay and Saving
+
+## Replay and Saving [Semester 2?]
 #### Replay
 >replay value? 
+* Quick and short party game session with family.
 
-* Experimenting with new loadouts and methods of completing the same tasks with more efficiency.
-* Quick and short party game session with family [Reword for later]
+#### Saving [Semester 2]
+> Allow multiple save files for different playthroughs?
+* Process should only be saved after each successful level completion.
+* Players should be able to restart from the beginning of the level.
 
-#### Saving
-
-*Multiple save files for different progress?
-*[Semester 2 idea] -> Cosmetics gained from achievements are kept even after file wipe?
 
 ## Easter Eggs [Semester 2]
 * Dragon Slayer - Berserk
