@@ -1,12 +1,19 @@
 ## Level #1
-Synopsis
-Introductory Material
+
+### Synopsis
+
+### Introductory Material
+
 Cut scene? Mission briefing?
 
-Objectives
-Physical Description
-Map
-Critical Path
-Encounters
-Level Walkthrough
-Closing Material
+### Objectives
+
+### Physical Description
+
+### Map
+
+### Critical Path
+
+### Encounters
+
+### Level Walkthrough
