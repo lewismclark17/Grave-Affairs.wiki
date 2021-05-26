@@ -1,6 +1,6 @@
 # Table of Content:
-* ## [Issue tracking](https://github.com/lewismclark17/Grave-Affairs/wiki/Issue-tracking-&-Bug-report#issue-tracking)
-* ## [Bug Report](https://github.com/lewismclark17/Grave-Affairs/wiki/Issue-tracking-&-Bug-report#bug-report)
+* ### [Issue tracking](https://github.com/lewismclark17/Grave-Affairs/wiki/Issue-tracking-&-Bug-report#issue-tracking)
+* ### [Bug Report](https://github.com/lewismclark17/Grave-Affairs/wiki/Issue-tracking-&-Bug-report#bug-report)
 ***
 
 ## Issue tracking
