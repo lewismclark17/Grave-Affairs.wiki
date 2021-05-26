@@ -48,7 +48,11 @@ When it comes to the used colours, the game follows a colour pallet that is set 
 
 ### Second semester: 
 
--	Number of Locations
--	Number of Levels
--	Number of tasks
+* Number of Locations:
+
+* Number of Levels:
+
+* Number of tasks:
+
+* Introduced content:
 
