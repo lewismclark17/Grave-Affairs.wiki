@@ -7,7 +7,6 @@ The first level of the game is about players getting to know the controls and ex
 
 The game’s mechanics are self-explanatory and easy to pick up, however, the game does include a basic tutorial for those who require the insight on controller presets and main game overview. 
 
-![](https://drive.google.com/file/d/1mhi93GDHA127QgdNnhsDUErNoWxtQlZy/view)
 
 ### Objectives
 
