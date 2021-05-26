@@ -35,7 +35,14 @@ Players in “Grave Affairs” take a role of medieval plague doctors, receiving
 When it comes to the used colours, the game follows a colour pallet that is set universally across all UI, assets, and lighting. This ensures unity of detail and feel across the level. Using the contrast between the dark and earthy colours with bright and colourful lights, the game portrays dark and slightly unsettling atmosphere. The game look can be described as a “Halloween inspired” or “ambient”.
 
 # Project scope 
-(first and second semester)
+
+First semester:
 -	Number of Locations
 -	Number of Levels
 -	Number of tasks
+
+Second semester: 
+-	Number of Locations
+-	Number of Levels
+-	Number of tasks
+
