@@ -4,17 +4,17 @@
 > What are the rules to the game, both implicit and explicit. This is the model of the universe that the game works under. Think of it as a simulation of a world, how do all the pieces interact? This actually can be a very large section.
 
 [Most important -> least important]
-*Player navigation: There should be more than one way to complete a goal.
-*Player interaction: Player should be able to experiment with the game mechanics. (Corpse basketball with ragdoll physics?)
-*Player visibility: Players should be to see where they are on the map.
+* Player navigation: There should be more than one way to complete a goal.
+* Player interaction: Player should be able to experiment with the game mechanics. (Corpse basketball with ragdoll physics?)
+* Player visibility: Players should be to see where they are on the map.
 
 *Body disposal: There should be multiple ways to get rid of the body/queue to complete the level.
 
 [Semester 2]
-*Body decay: Must get rid of body before decay sets in or it will attract pests.
-*Body storage: There should be a way to delay the decay timer.
-*Pest control: Preventable by proper body disposal...?
-*Disease control: Players should be able to use herbs/potions to heal from pest/disease damage.
+* Body decay: Must get rid of body before decay sets in or it will attract pests.
+* Body storage: There should be a way to delay the decay timer.
+* Pest control: Preventable by proper body disposal...?
+* Disease control: Players should be able to use herbs/potions to heal from pest/disease damage.
 
 ## Physics
 >How does the physical universe work?
