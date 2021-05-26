@@ -6,7 +6,13 @@
 While having a gruesome topic, the game is made to be fun and whacky by using a cute lowpoly style with simple and clear graphics and mechanics. The viewpoint of the game is placed as an isometric view, giving it a readable design, and avoiding the use of split screen during the rounds. 
 
 ## Feature Set
+
+Timed game modes, local co-op, 4 playable characters, level progression system, lowpoly graphics, ragdoll physics.
+
 ## Genre
+
+Tags: Puzzle, simulation, local co-op, multiplayer, 4 player local, casual, family friendly, funny, indie, cute, adventure
+
 ## Target Audience
 ## Game Flow
 ## Look and Feel
