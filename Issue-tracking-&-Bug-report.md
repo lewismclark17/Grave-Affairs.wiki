@@ -1,11 +1,11 @@
-Content:
-* 
-* [Bug Report](https://github.com/lewismclark17/Grave-Affairs/wiki/Issue-tracking-&-Bug-report#bug-report)
+# Table of Content:
+* ## [Issue tracking](https://github.com/lewismclark17/Grave-Affairs/wiki/Issue-tracking-&-Bug-report#issue-tracking)
+* ## [Bug Report](https://github.com/lewismclark17/Grave-Affairs/wiki/Issue-tracking-&-Bug-report#bug-report)
 ***
 
-# Issue tracking
+## Issue tracking
 
-## Labelling system:
+### Labelling system:
 The labels are broken down into three main categories. 
 * [Origin] - Where the bug originated from and if there has been changes/updates made to address them.
 * [Status & Changes] - What is the current status on the bug? Has anyone been notified/assigned to it?
@@ -35,7 +35,7 @@ The labels are broken down into three main categories.
 >Explain how we keep track of issues here:
 
 
-# Bug report
+## Bug report
 If testers and players have encountered bugs during their playthrough. The bug report template is used to to submit both text and screenshots of the bug into the issue tracker.
 
 ```
