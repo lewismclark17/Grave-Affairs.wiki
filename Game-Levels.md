@@ -15,6 +15,8 @@ The objective of this level is to achieve the required number of buried bodies (
 
 ### Physical Description
 
+Isometric view onto the map consisting of the outside environment and a house including several rooms and props inside of them. Players use 4 different character models to interact with the props and dead bodies with ragdoll physics.
+
 ### Map
 
 The introductory level map consists of:
@@ -36,13 +38,13 @@ In the first level, the players encounter only each other on the map. There are 
 
 ### Level Walkthrough
 
-Press "New game" to start the level
-Read through the tutorial to learn the basics
-Press "A" to join into the level and wait for the remaining players
-Move towards the bodies which were delivered by the cart
-Pick up a body by pressing "X" and drag it towards the hole
-Put the body into the hole (successfully) until a point has been given
-Repeat until the time runs out and you have the needed number of bodies burried
-Find out on the scoreboard if you reached the needed number to complete the level
+1. Press "New game" to start the level
+2. Read through the tutorial to learn the basics
+3. Press "A" to join into the level and wait for the remaining players
+4. Move towards the bodies which were delivered by the cart
+5. Pick up a body by pressing "X" and drag it towards the hole
+6. Put the body into the hole (successfully) until a point has been given
+7. Repeat until the time runs out and you have the needed number of bodies burried
+8. Find out on the scoreboard if you reached the needed number to complete the level
 
 ## Level #2
