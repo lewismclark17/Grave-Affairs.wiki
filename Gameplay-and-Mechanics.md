@@ -1,12 +1,12 @@
->Players and character mechanics [Here's to a major list of basic English to edit right now]
+>Players and character mechanics..?
 
 ## Mechanics
 > What are the rules to the game, both implicit and explicit. This is the model of the universe that the game works under. Think of it as a simulation of a world, how do all the pieces interact? This actually can be a very large section.
 
-[Most important -> least important]
-* Player navigation: There should be more than one way to complete a goal.
-* Player interaction: Player should be able to experiment with the game mechanics. (Corpse basketball with ragdoll physics?)
-* Player visibility: Players should be to see where they are on the map.
+[Expand out]
+1. Navigation: There should always be more than one way for players to reach their destination.
+2. Experimentation: Player should be able to experiment with the game mechanics.
+3. Player visibility: Players should be to see where they are on the map.
 
 *Body disposal: There should be multiple ways to get rid of the body/queue to complete the level.
 
@@ -20,17 +20,15 @@
 >How does the physical universe work?
 
 ## Movement
- >description of 
+ 
 
 #### General Movement
 
 #### Other Movement
 
 ## Objects
->How does one interact with objects?
-
 #### Pickup/releasing Objects
-Single keypress for object interaction.
+All objects can be interacted with a single keypress.
 * Controller: A
 * Keyboard: E
 
@@ -40,23 +38,26 @@ Single keypress for object interaction.
 ## Actions
 ### Picking Up, Carrying and Dropping
 > How player picks up dead bodies. (it's a Snap-on effect)
+> Also explain how the yeet works.
+
 * Player needs to be within close range to interact with objects.
 * Anything grabbed by the player will trail after the player.
 
 
 
 ## Screen Flow
-> (Insert image here)
 >A graphical description of how each screen is related to every other and a description of the purpose of each screen.
 #### Screen Flow Chart:
 *Centre -> Top right corner -> Bottom right corner -> Left half of the screen
 
 #### Screen Descriptions
-> (Pretty sure this is wrong but-)
-* Centre: Mission brief.
-* Top right: Countdown timer.
-* Bottom right: Progress bar.
-* Left half
+* Start menu: This is the title screen. 
+Players can continue their current playthrough with [Continue] or start a brand new game with [New game]. 
+[Options] would allow players to customise the game's graphical, sound and control input to suit their playstyle.
+[Quit Game] will terminate the game until the player decides to play the game again.
+
+* Level completion:
+* [Semester 2] Pause menu:
 
 #### Options Screen
 > [WIP]
@@ -68,26 +69,34 @@ Single keypress for object interaction.
 > - Resolution scaling
 > - Windowed/ Full screen mode.
 * Sound:
-> - Music / SFX / Master volume control. - Allowing players to customise how loud the game audio should be.
+> - Music / SFX / Master volume control. - Allowing players to customise how loud they want game audio to be.
 
 * Gameplay:
 - Control input: Keyboard/Controller.
-- - Remappable control scheme.
+- Remappable control scheme.
 
 
 ## Replay and Saving
-> [Semester 2?]
-#### Replay
-* Early to learn, hard to master. Failing a level just means you have to try a different approach.
-* Quick and short party game session with family.
-#### Saving
-> [Semester 2]
+### First Semester:
+
+### Second Semester:
+### Replay
+* Early to learn but hard to master. Players are encouraged to experiment with mechanics like the ragdoll physics to complete tasks in new and hilarious ways. There's always going to be an element of uncertainty over precision. 
+Example: By exploiting ragdoll and the instant pickup mechanic, players could throw bodies to each other across the map to complete the objectives faster.
+
+### Saving
+#### Second semester:
 * Allow multiple save files for different playthroughs.
-* Process should only be saved after a successful level completion.
-* If players failed to complete a level, the game should restart at the beginning of the level.
+* Game progress can be only saved after a successful level completion. If the player fails to complete the level, then the level will reset.
 
 
 ## Easter Eggs
-> [Semester 2]
+A catalogue of games and pop culture reference that might/might not have influenced the development process of Grave affairs.
+
+#### First semester:
+* Oil lamp - Dishonored
+
+#### Second semester:
 * Dragon Slayer - Berserk
 * Transistor - Transistor
+* Pure Nail - Hollow Knight
