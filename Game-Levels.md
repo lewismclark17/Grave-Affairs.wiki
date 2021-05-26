@@ -11,6 +11,9 @@ Cut scene? Mission briefing?
 
 ### Objectives
 
+The objective of this level is to achieve the required number of buried bodies (which is based on the number of players joined, the more players in the level, the more bodies need to be buried). For the first level, there are no bodies with conditions, meaning that all bodies need simple burial to count towards the score. The way you reach this objective is by picking up a body and dropping it into the hole on the opposite side of the map. All players share the same objective of putting bodies in the hole and share the same number score. In the end, the player’s score is marked together against system to measure their success. 
+In the next levels, more mechanics will be added like body conditions, which require certain objects to be buried with items that are requested. This does not change the whole gameplay but adds more complexity and purpose to it. The overall objective of the game is to burry the bodies of varied difficulty.
+
 ### Physical Description
 
 ### Map
