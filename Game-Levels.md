@@ -18,6 +18,19 @@ In the next levels, more mechanics will be added like body conditions, which req
 
 ### Map
 
+The introductory level map consists of:
+
+-	Road for the carriage and body arrival on the bottom of the map
+-	Main hub (the reception desk and preparation table)
+-	Furnace room (for alternative body disposal)
+-	Study room (for object retrieval)
+-	Backroom (for more object retrieval)
+-	Storage room (for coffin storage)
+-	Outside area (for body burial and lobby space)
+-	River (for alternative body disposal)
+
+For the introductory level, many rooms are blocked off and the light for them is dimmed, as they are not in use and do not require the player’s presence. The main areas that are used are road for the body retrieval and outside area for body burial and lobby space.
+
 ### Critical Path
 
 ### Encounters
