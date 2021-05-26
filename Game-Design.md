@@ -17,6 +17,10 @@ Tags: Puzzle, simulation, local co-op, multiplayer, 4 player local, casual, fami
 
 
 ## Target Audience
+
+PG-13 rating “Parental Guidance: some material may be inappropriate for children under 13”.
+The game is made for people ages 13 to 55 who enjoy playing casual couch games on computer or console. The game is cheap and accessible, making majority of classes, genders, and sexualities to have access for purchase. “Grave Affairs” represents dark themes, hence why the target audience is not E rating, as it includes representation of death, dead bodies, and plague. However, the game represents the topic in a fun, cute and cheerful way, making it less about the topic and more about fun physics and gameplay.
+
 ## Game Flow
 ## Look and Feel
 # Project scope 
