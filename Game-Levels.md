@@ -7,6 +7,7 @@ The first level of the game is about players getting to know the controls and ex
 
 The game’s mechanics are self-explanatory and easy to pick up, however, the game does include a basic tutorial for those who require the insight on controller presets and main game overview. 
 
+The tutorial includes basic controls for "move" and "pick up" and visual representation of task completion so all ages are able to understand and remember it quickly, rather than reading a long list of text.
 
 ### Objectives
 
