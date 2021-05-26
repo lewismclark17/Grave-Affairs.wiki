@@ -36,12 +36,18 @@ When it comes to the used colours, the game follows a colour pallet that is set 
 
 # Project scope 
 
-First semester:
--	Number of Locations
--	Number of Levels
--	Number of tasks
+### First semester:
 
-Second semester: 
+* Number of Locations: the plan for this semester is to create one main location for the player to explore, a basic morgue building with a graveyard. This location has multiple rooms that are darkened to avoid confusion of the player but are also introduced to show that there is more mechanics to the game later on.
+
+* Number of Levels: the game has one main level introduced this semester, that acts as an introductory level through which players get used to the game and get a feel for it.
+
+* Number of tasks: the players are introduced with two main tasks in the first level – picking up bodies from the pile and dropping them into the hole to get a point. The players must do this several time in a timely manner in order to complete the level.
+
+* Introduced content: character movement, co-op set up, character animation, ragdoll physics, introductory map set up (assets and lighting), main UI (interface and interactive), level mechanics, win and loss condition and score tracker. 
+
+### Second semester: 
+
 -	Number of Locations
 -	Number of Levels
 -	Number of tasks
