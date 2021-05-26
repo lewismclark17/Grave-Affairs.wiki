@@ -1,22 +1,5 @@
 >Players and character mechanics [Here's to a major list of basic English to edit right now]
 
-## Game progression
-*Player must complete all assigned tasks within time limit before progressing onto next level.
-*Failing to finish all the tasks before the timer runs out will result game over.
-
-## Mission/challenge structure
-> Basic body disposal/ special disposal requirements.
-* Standard mission:
-*
-
-
-## Play flow
-### Body burial:
-* Player -> read notes from noticeboard for task prompt -> grab dead body from designated area-> fulfil any tasks required for burial -> bring body into graveyard -> dig up burial plot and bury the body -> Add decoration/anything else left to fulfil the task.
-
-> If body requires cremation, then: bring body to furnace -> prep body for cremation -> cremate.
-
-
 ## Mechanics
 > What are the rules to the game, both implicit and explicit. This is the model of the universe that the game works under. Think of it as a simulation of a world, how do all the pieces interact? This actually can be a very large section.
 
@@ -32,8 +15,6 @@
 *Body storage: There should be a way to delay the decay timer.
 *Pest control: Preventable by proper body disposal...?
 *Disease control: Players should be able to use herbs/potions to heal from pest/disease damage.
-
-
 
 ## Physics
 >How does the physical universe work?
