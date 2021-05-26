@@ -36,4 +36,13 @@ In the first level, the players encounter only each other on the map. There are 
 
 ### Level Walkthrough
 
+Press "New game" to start the level
+Read through the tutorial to learn the basics
+Press "A" to join into the level and wait for the remaining players
+Move towards the bodies which were delivered by the cart
+Pick up a body by pressing "X" and drag it towards the hole
+Put the body into the hole (successfully) until a point has been given
+Repeat until the time runs out and you have the needed number of bodies burried
+Find out on the scoreboard if you reached the needed number to complete the level
+
 ## Level #2
