@@ -30,9 +30,9 @@ The introductory level map consists of:
 
 For the introductory level, many rooms are blocked off and the light for them is dimmed, as they are not in use and do not require the player’s presence. The main areas that are used are road for the body retrieval and outside area for body burial and lobby space.
 
-### Critical Path
-
 ### Encounters
+
+In the first level, the players encounter only each other on the map. There are no NPCs or supporting characters and all of the game explanation is done through visual ques and introductory content. There are no other AI that the players interact with so far. However, players may interact with each other and steal the objects or bodies from each other as the level goes. This can also be done as a positive mechanic, as players may cooperate together strategically to throw bodies towards each other to shorten the distance it takes to reach the other side of the map.
 
 ### Level Walkthrough
 
