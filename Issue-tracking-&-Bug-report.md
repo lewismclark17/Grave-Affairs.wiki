@@ -1,3 +1,8 @@
+Content:
+* 
+* [Bug Report](https://github.com/lewismclark17/Grave-Affairs/wiki/Issue-tracking-&-Bug-report#bug-report)
+***
+
 # Issue tracking
 
 ## Labelling system:
