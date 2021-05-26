@@ -1,9 +1,26 @@
-#Issue tracking
->Explain how we keep track of issues here:
->Labelling system?
->Issue tracking template.
+# Issue tracking
 
-# Bug report:
+## Labelling system:
+* OS (Operating system) - MacOS, Windows
+* STATUS - (Assigned/ Need Testing)
+* Priority - (Low Mid, High)
+* Version - ( 0.1, 0.2 )
+* Input - (Controller/ Keyboard)
+* Bug -
+* Changes -
+* Documentation -
+* Duplicate -
+* Fixed -
+* Help wanted -
+* Invalid -
+* Won't fix -
+
+* Issue tracking template:
+>Explain how we keep track of issues here:
+
+
+# Bug report
+If testers and players have encountered bugs during their playthrough. The bug report template is used to to submit both text and screenshots of the bug into the issue tracker.
 
 ```
 **Describe the bug**
