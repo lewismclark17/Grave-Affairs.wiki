@@ -29,6 +29,11 @@ Starting in the main menu, the controls are simple to navigate through and choos
 Players in “Grave Affairs” take a role of medieval plague doctors, receiving incoming bodies, preparing items, meeting the “last wishes”, and burying them into the hole. During a round, the players are presented with normal corpses, as well as corpses with special conditions to deal with before the time runs out. There is only a set amount of time each level for the player to complete the objective within and any score on top of that is received as extras. After the time runs out, a scoreboard menu appears with the recorded number and either a level “completed” or “failed” score is received. The scoreboard also represents the personal scores achieved by each player and the credits they received. From there, the player can choose to either quit the game, replay the level or continue with the next level. 
 
 ## Look and Feel
+
+“Grave Affairs” is a game that is based heavily on its aesthetics to tell the story and portray the theme of the game. While having a gruesome topic of work at the burial grounds, the aesthetics of the game are cute, fun and enjoyable. The overall feeling of the game can be described as “cheerfully grim”, which is described well through the assets, lighting, and concepts. “Grave Affairs” is also set in the medieval ages but slightly shifts some timelines in order to represent an overall “old time” feel.
+
+When it comes to the used colours, the game follows a colour pallet that is set universally across all UI, assets, and lighting. This ensures unity of detail and feel across the level. Using the contrast between the dark and earthy colours with bright and colourful lights, the game portrays dark and slightly unsettling atmosphere. The game look can be described as a “Halloween inspired” or “ambient”.
+
 # Project scope 
 (first and second semester)
 -	Number of Locations
