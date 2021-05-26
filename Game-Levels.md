@@ -5,9 +5,9 @@ The first level of the game is about players getting to know the controls and ex
 
 ### Introductory Material
 
-The game level includes a tutorial screen with basic explanation of the controls 
+The game’s mechanics are self-explanatory and easy to pick up, however, the game does include a basic tutorial for those who require the insight on controller presets and main game overview. 
 
-Cut scene? Mission briefing?
+![](https://drive.google.com/file/d/1mhi93GDHA127QgdNnhsDUErNoWxtQlZy/view)
 
 ### Objectives
 
