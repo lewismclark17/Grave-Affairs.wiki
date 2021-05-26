@@ -9,12 +9,6 @@
 * Standard mission:
 *
 
-## Objectives
-
-*Bury or cremate the dead according to their individual needs.
-*Finish all tasks before the timer runs out.
-*Make sure there's no backlog or there would be fail-state consequences.
-*(Not very related but-) Making sure there's a balanced level of chaos in ratio to gameplay difficulty?
 
 ## Play flow
 ### Body burial:
