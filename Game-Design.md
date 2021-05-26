@@ -7,7 +7,7 @@ While having a gruesome topic, the game is made to be fun and whacky by using a 
 
 ## Feature Set
 
-Timed game modes, local co-op, 4 playable characters, level progression system, lowpoly graphics, ragdoll physics.
+Timed game modes, local co-op, 4 playable characters, level progression system, lowpoly graphics, ragdoll physics, isometric view.
 
 ## Genre
 
