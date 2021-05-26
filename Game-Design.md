@@ -11,7 +11,10 @@ Timed game modes, local co-op, 4 playable characters, level progression system, 
 
 ## Genre
 
-Tags: Puzzle, simulation, local co-op, multiplayer, 4 player local, casual, family friendly, funny, indie, cute, adventure
+“Grave Affairs” is a 4-player co-op game that is made for the whole family to enjoy and is easy to pick up. The game is controller-based, relying on it being a couch game that people pick-up on a go. The game also has a small competitive aspect between the players. 
+
+Tags: Puzzle, simulation, local co-op, multiplayer, 4 player local, casual, family friendly, funny, indie, cute, adventure, controller.
+
 
 ## Target Audience
 ## Game Flow
