@@ -1,19 +1,30 @@
 # Issue tracking
 
 ## Labelling system:
+The labels are broken down into three main categories. 
+* [Origin] - Where the bug originated from and if there has been changes/updates made to address them.
+* [Status & Changes] - What is the current status on the bug? Has anyone been notified/assigned to it?
+* [Feature Request] - Requesting and submitting ideas that could improve the gameplay.
+
+#### Origin
 * OS (Operating system) - MacOS, Windows
-* STATUS - (Assigned/ Need Testing)
-* Priority - (Low Mid, High)
-* Version - ( 0.1, 0.2 )
+* Version - (0.1, 0.2.etc) 
 * Input - (Controller/ Keyboard)
 * Bug -
-* Changes -
+* Changes - Basically whatever has been implemented to address the issue.
+
+#### Minor
+* STATUS - Assigned/ Need Testing
+* Priority - Low Mid, High
 * Documentation -
 * Duplicate -
 * Fixed -
 * Help wanted -
 * Invalid -
 * Won't fix -
+
+#### Feature Request 
+* Feature Request - This is purely used for suggesting new mechanics, ideas and elevating any bugs that could be a new feature.
 
 * Issue tracking template:
 >Explain how we keep track of issues here:
