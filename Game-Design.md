@@ -23,6 +23,10 @@ PG-13 rating “Parental Guidance: some material may be inappropriate for childr
 The game is made for people ages 13 to 55 who enjoy playing casual couch games on computer or console. The game is cheap and accessible, making majority of classes, genders, and sexualities to have access for purchase. “Grave Affairs” represents dark themes, hence why the target audience is not E rating, as it includes representation of death, dead bodies, and plague. However, the game represents the topic in a fun, cute and cheerful way, making it less about the topic and more about fun physics and gameplay.
 
 ## Game Flow
+
+Starting in the main menu, the controls are simple to navigate through and choose between starting a new game, continuing, or exiting. When starting the first level, the players are presented with a simple tutorial that explains the theme of the game and the main controls. Afterwards, players have 10 seconds to connect to the level and each get assigned a random character to play as. 
+Players in “Grave Affairs” take a role of medieval plague doctors, receiving incoming bodies, preparing items, meeting the “last wishes”, and burying them into the hole. During a round, the players are presented with normal corpses, as well as corpses with special conditions to deal with before the time runs out. There is only a set amount of time each level for the player to complete the objective within and any score on top of that is received as extras. After the time runs out, a scoreboard menu appears with the recorded number and either a level “completed” or “failed” score is received. The scoreboard also represents the personal scores achieved by each player and the credits they received. From there, the player can choose to either quit the game, replay the level or continue with the next level. 
+
 ## Look and Feel
 # Project scope 
 (first and second semester)
