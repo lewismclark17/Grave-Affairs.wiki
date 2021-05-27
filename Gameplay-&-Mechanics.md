@@ -1,10 +1,15 @@
 ## Mechanics
 #### Semester 1:
-1. Navigation: Multiple pathways for players to reach their destination. There should always be a center of focus that players can gather to meet up. (i.e. accessing graveyard through the front door or riverbank. The main hall of the church)
-2. Emergent gameplay: Players should be able to combine different mechanics to suit their playstyle. Mechanics should be able to interact with each other to create new and unexpecting chaos in-game.
-3. Visual clarity: Everything should be easily identifiable from a distance. This applies to level layout, visual clutter, and status effects. 
+1. Navigation: 
+  Multiple pathways for players to reach their destination. There should always be a center of focus that players can gather to meet up. (i.e. accessing graveyard through the front door or riverbank. The main hall of the church)
+2. Emergent gameplay: 
+  Players should be able to combine different mechanics to suit their playstyle. Mechanics should be able to interact with each other to create new and unexpecting chaos in-game.
+3. Visual clarity: 
+  Everything should be easily identifiable from a distance. This applies to level layout, visual clutter, and status effects. 
 4. Countdown timer:
-5. Ragdoll: (Something else about how chaotic not knowing the weight of something feels.
+>explain countdown mechanic here?)
+5. Ragdoll: 
+  (Something else about how chaotic not knowing the weight of something feels.
 
 *Body disposal: There should be multiple ways to get rid of the body/queue to complete the level.
 
