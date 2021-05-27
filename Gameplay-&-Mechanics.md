@@ -15,36 +15,40 @@
 5. Physics: 
    - Giving interactable objects weight
 
-6. Body disposal: There are multiple ways to get rid of dead bodies. Cremation, burial, and dumping.
+6. Body disposal: There are three ways to get rid of dead bodies, these are cremation, burials, and dumping. Each method has unique requirements and offers different types of advantages/disadvantages when used. 
+   - Cremation can only be done with the furnace and requires cleaning. [Semester 2]
+   - Burials 
 
 #### Semester 2:
 7.  Decay: If a body hasn’t been attended to within a certain time period. A penalty will apply as the body slowly decays and attract pests. 
-8.  Storage: 
-9.  Pest: Pests are environmental hazards that will only spawn when the bodies had started to decay. They can multiply and inflict damage to the player if not taken care of. Pests can be countered by cremating the infested body with the furnace.
+8.  Crafting: 
+9.  Pest: Pests are environmental hazards that will only spawn when the bodies had started to decay. They can move around the level to multiply and inflict damage to the players. Pests can be countered by cremating the infested body with the furnace.
 10. Disease Control: Players should be able to use herbs/potions to heal from pest/disease damage.
+11. Health: Players can lose health to pests and catch the plague from dead bodies. However, players can regain health using medical herbs/potions crafted from brewing stations.
 
-## Movement
+### Movement
 
 #### General Movement:
 >This is pretty much directional
 #### Other Movement:
 
-## Objects
-#### Pickup/releasing Objects
-All objects can interact with a single keypress.
-* Controller: A
-* Keyboard: E
+### Objects
+>Pickups and static interactions here
 
-## Actions
+
+### Actions
 ### Picking Up, Carrying and Dropping
 > How player picks up dead bodies. (it's a Snap-on effect)
 > Also explain how the yeet works.
 
+All objects can interact with a single keypress.
+* Controller: A
+* Keyboard: E
 * Player needs to be within close range to interact with objects.
 * Anything grabbed by the player will trail after the player.
 
 
-## Screen Flow
+### Screen Flow
 
 #### Screen Flow Chart:
 [Start of level] -> [Tutorial] -> [Join game prompt] -> [Countdown timer] -> [Progress counter]
@@ -71,6 +75,7 @@ This shows up after the player has either completed or failed the level. There's
   * [Pause menu] - > [current score] -> [current task remaining] - > [Players in the game] ->
 
 #### Options Screen
+>reminder that this is describling things
 * Graphics:
 
   * Resolution scaling
@@ -84,18 +89,18 @@ This shows up after the player has either completed or failed the level. There's
   * Remappable control scheme.
 
 
-## Replay and Saving
-### Replay
+### Replay and Saving
+##### Replay
 * Early to learn but hard to master. Players are encouraged to experiment with mechanics like ragdoll physics to complete tasks in new and hilarious ways. There's always going to be an element of uncertainty over precision. 
 Example: By exploiting ragdoll and the instant pickup mechanic, players could throw bodies at each other across the map to complete the objectives faster.
 
-### Saving
-#### Second semester:
+#### Saving
+##### Second semester:
 * Allow multiple save files for different playthroughs.
 * Game progress can be only saved after successful level completion. If the player fails to complete the level, the level will reset.
 
 
-## Easter Eggs
+### Easter Eggs
 A catalog of games and pop culture reference that might/might not have influenced the development process of Grave affairs.
 
 #### Semester 1:
