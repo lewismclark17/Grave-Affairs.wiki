@@ -37,6 +37,7 @@ The labels are broken down into three main categories.
 
 * Feature Request - This is purely used for suggesting new mechanics, ideas and elevating any bugs that could be a new feature.
 
+
 ### Issue tracking template:
 Similar to the bug report template, the issue tracking template is simplified to just record any new information/changes to exisitng bugs.
 
@@ -61,6 +62,8 @@ Similar to the bug report template, the issue tracking template is simplified to
 If applicable, add screenshots to help explain your problem.
 
 ```
+
+***
 
 
 ## Feature request template
