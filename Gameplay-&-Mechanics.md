@@ -44,14 +44,13 @@
     - Players can lose health to pests and catch the plague from dead bodies. However, players can regain health using medical herbs/potions crafted from brewing stations.
 
 ### Movement:
-* Players can walk in multi-directional with either WASD/directional keys on the keyboard or joysticks on the controllers.
-* 
+* Walk: Players can walk in multi-directional with either WASD/directional keys on the keyboard or joysticks on the controllers.
 
 #### Semester 2:
-* Sprint
+* Sprint: Players can use a speed boost to temporarily move faster across the map. Once the boost is used, it will be on a short cooldown before it can be used again.
 
 ### Interaction:
-All interactable objects can be interacted with a single keypress, it is the same binding for pickup and release.
+All interactable objects can interacted with a single keypress, it is the same binding for pickup and release.
    * Controller: A 
    * Keyboard: E
 
