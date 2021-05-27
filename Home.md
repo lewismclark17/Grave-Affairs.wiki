@@ -2,7 +2,7 @@ Welcome to the Grave-Affairs wiki!
 
 [Game Design](https://github.com/lewismclark17/Grave-Affairs/wiki/Game-Design)
 
-[Gameplay and Mechanics](https://github.com/lewismclark17/Grave-Affairs/wiki/Gameplay-and-Mechanics)
+[Gameplay and Mechanics](https://github.com/lewismclark17/Grave-Affairs/wiki/Gameplay-&-Mechanics)
 
 [Game Levels](https://github.com/lewismclark17/Grave-Affairs/wiki/Game-Levels)
 
