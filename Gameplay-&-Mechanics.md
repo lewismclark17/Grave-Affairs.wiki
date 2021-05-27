@@ -13,13 +13,16 @@
    - This is the countdown timer that dictates how long the levels should last. The level ends when the timer reaches zero.
 
 5. Ragdoll physics: 
-   - Giving interactable objects weight
+   - Giving interactable objects the illusion of weight when picked up and thrown. 
+   - Each object is weighted differently in relation to its model size. They can bounce off other ragdoll objects and surfaces in often unpredictable ways. Allowing a moment of chaos in a controlled environment.
+ 
+   - This can be applied to the "hammer shot", where players would perform a quick spin to gain momentum and throw the body across the level.
 
 6. Body disposal: 
    - There are three ways to get rid of dead bodies, these are cremation, burials, and dumping. Each method has unique requirements and offers different types of advantages/disadvantages when used. 
 
    - Cremation [Semester 2]: 
-     - Requires the furnace to be active
+     - Requires fuel to activate the furnace for cremation. The player must use urns to collect and get rid of ashes.
    
    - Burials: 
      - This is split between plot burials and mass burials. Plot burials are for nobles and other notable members of society, while mass burials are for plague victims with no specific burial requests.
@@ -61,8 +64,8 @@ If the player has changed directions, the object will simply re-orient itself be
 ### Screen Flow
 
 #### Screen Flow Chart:
+
 [Start of level] -> [Tutorial] -> [Join game prompt] -> [Countdown timer] -> [Progress counter]
->wordy explanation on how the above actually works.
 
 * Tutorial dialogue: 
    * Simple explanation of the theme and how movement mechanics works in this game.
