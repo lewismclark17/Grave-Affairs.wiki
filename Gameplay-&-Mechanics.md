@@ -2,39 +2,38 @@
 #### Semester 1:
 1. Navigation: 
    - Multiple pathways for players to reach their destination. There should always be a center of focus that players can gather to meet up. (i.e. accessing graveyard through the front door or riverbank. The main hall of the church)
+
 2. Emergent gameplay: 
    - Players should be able to combine different mechanics to suit their playstyle. Mechanics should be able to interact with each other to create new and unexpecting chaos in-game.
-3. Visual clarity: 
-   - Everything should be easily identifiable from a distance. This applies to level layout, visual clutter, and status effects. 
-4. Countdown timer:
-   - explain countdown mechanic here?)
-5. Ragdoll: 
-   - (Something else about how chaotic not knowing the weight of something feels.
 
-*Body disposal: There should be multiple ways to get rid of the body/queue to complete the level.
+3. Visual clarity: 
+   - Everything should be easily identifiable from a distance. This applies to level layout, visual clutter, and status effects.
+
+4. Countdown timer:
+   - This is the countdown timer that dictates how long the levels should last. The level ends when the timer reaches zero.
+
+5. Physics: 
+   - Giving interactable objects weight
+
+6. Body disposal: There are multiple ways to get rid of dead bodies. Cremation, burial, and dumping.
 
 #### Semester 2:
-* Body decay: Must get rid of the body before decay sets in or it will attract pests.
-* Body storage: There should be a way to delay the decay timer.
-* Pest spawn/ control: Preventable by proper body disposal...?
-* Disease Control: Players should be able to use herbs/potions to heal from pest/disease damage.
-
-## Physics
->How does the physical universe work?
+7.  Decay: If a body hasn’t been attended to within a certain time period. A penalty will apply as the body slowly decays and attract pests. 
+8.  Storage: 
+9.  Pest: Pests are environmental hazards that will only spawn when the bodies had started to decay. They can multiply and inflict damage to the player if not taken care of. Pests can be countered by cremating the infested body with the furnace.
+10. Disease Control: Players should be able to use herbs/potions to heal from pest/disease damage.
 
 ## Movement
 
-#### General Movement
-#### Other Movement
+#### General Movement:
+>This is pretty much directional
+#### Other Movement:
 
 ## Objects
 #### Pickup/releasing Objects
 All objects can interact with a single keypress.
 * Controller: A
 * Keyboard: E
-
-#### Moving Objects
-
 
 ## Actions
 ### Picking Up, Carrying and Dropping
