@@ -1,17 +1,20 @@
 # Table of Content:
-* ### [Issue tracking](https://github.com/lewismclark17/Grave-Affairs/wiki/Issue-tracking-&-Bug-report#issue-tracking)
+* ### [Issue tracking](https://github.com/lewismclark17/Grave-Affairs/wiki/Issue-tracking-%26-Bug-report/_edit#-issue-tracking-template )
+* ### [Feature request](https://github.com/lewismclark17/Grave-Affairs/wiki/Issue-tracking-%26-Bug-report/_edit#feature-request-template
 * ### [Bug Report](https://github.com/lewismclark17/Grave-Affairs/wiki/Issue-tracking-&-Bug-report#bug-report)
 ***
 
 ## Issue tracking
 
 ### Labelling system:
-The labels are broken down into three main categories. 
+The labels are broken down into three main categories.
+
 * [Origin] - Where the bug originated from and if there has been changes/updates made to address them.
 * [Status & Changes] - What is the current status on the bug? Has anyone been notified/assigned to it?
 * [Feature Request] - Requesting and submitting ideas that could improve the gameplay.
 
 #### Origin
+
 * OS (Operating system) - MacOS, Windows
 * Version - (0.1, 0.2.etc) 
 * Input - (Controller/ Keyboard)
@@ -19,6 +22,7 @@ The labels are broken down into three main categories.
 * Changes - Basically whatever has been implemented to address the issue.
 
 #### Minor
+
 * STATUS - Assigned/ Need Testing
 * Priority - Low Mid, High
 * Documentation -
@@ -29,11 +33,37 @@ The labels are broken down into three main categories.
 * Won't fix -
 
 #### Feature Request 
+
 * Feature Request - This is purely used for suggesting new mechanics, ideas and elevating any bugs that could be a new feature.
 
-* Issue tracking template:
+## * Issue tracking template:
 >Explain how we keep track of issues here:
 
+```
+
+## Please use [STATUS] and [Pirority] in [issues](https://github.com/lewismclark17/Grave-Affairs/issues) to check if the bug has been patched out
+
+**Expected behaviour**
+- How the bug should behave and affect the game.
+
+**current behaviour**
+- Has there been any changes to how the bug is acting now.
+
+*Steps to reproduce the bug**
+1. Go to '...'
+2. Click on '....'
+3. Scroll down to '....'
+4. See error
+
+
+**Screenshots**
+If applicable, add screenshots to help explain your problem.
+
+```
+
+
+## Feature request template
+This is just a very basic template for submitting ideas for features or content that could be added to the game.
 
 ```
 
