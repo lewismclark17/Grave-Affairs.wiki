@@ -1,10 +1,11 @@
 # Table of Content:
 * ### [Issue tracking](https://github.com/lewismclark17/Grave-Affairs/wiki/Issue-tracking-&-Bug-report#issue-tracking-1 )
-* ### [Feature request](https://github.com/lewismclark17/Grave-Affairs/wiki/Issue-tracking-&-Bug-report#issue-tracking-1)
+* ### [Feature request](https://github.com/lewismclark17/Grave-Affairs/wiki/Issue-tracking-&-Bug-report#feature-request-template)
 * ### [Bug Report](https://github.com/lewismclark17/Grave-Affairs/wiki/Issue-tracking-&-Bug-report#bug-report-1)
 ***
 
 ## Issue tracking
+Issue tracking is split into two sections, labelling system and the issue tracking template.
 
 ### Labelling system:
 The labels are broken down into three main categories.
@@ -36,8 +37,8 @@ The labels are broken down into three main categories.
 
 * Feature Request - This is purely used for suggesting new mechanics, ideas and elevating any bugs that could be a new feature.
 
-## * Issue tracking template:
->Explain how we keep track of issues here:
+### Issue tracking template:
+Similar to the bug report template, the issue tracking template is simplified to just record any new information/changes to exisitng bugs.
 
 ```
 
