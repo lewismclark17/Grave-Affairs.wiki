@@ -1,20 +1,18 @@
->Players and character mechanics..?
-
 ## Mechanics
-
-1. Navigation: Multiple pathways for players to reach their destination. There should always be a centre of focus that players can gather to meet up. (i.e. accessing graveyard  through the front door or riverbank. Main hall of the church)
-2. Emergent gameplay: Players should be able to combine different mechanics
-3. Visual clarity: Everything should be easily identifiable from a distance. This applies to level layout, visual clutter and status effects.
-4. Countdown timer:                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     
-5. Ragdoll: (Something else about how chaotic not knowing weight of something feels.
+#### Semester 1:
+1. Navigation: Multiple pathways for players to reach their destination. There should always be a center of focus that players can gather to meet up. (i.e. accessing graveyard through the front door or riverbank. The main hall of the church)
+2. Emergent gameplay: Players should be able to combine different mechanics to suit their playstyle. Mechanics should be able to interact with each other to create new and unexpecting chaos in-game.
+3. Visual clarity: Everything should be easily identifiable from a distance. This applies to level layout, visual clutter, and status effects. 
+4. Countdown timer:
+5. Ragdoll: (Something else about how chaotic not knowing the weight of something feels.
 
 *Body disposal: There should be multiple ways to get rid of the body/queue to complete the level.
 
->[Semester 2]
-* Body decay: Must get rid of body before decay sets in or it will attract pests.
+#### Semester 2:
+* Body decay: Must get rid of the body before decay sets in or it will attract pests.
 * Body storage: There should be a way to delay the decay timer.
-* Pest control: Preventable by proper body disposal...?
-* Disease control: Players should be able to use herbs/potions to heal from pest/disease damage.
+* Pest spawn/ control: Preventable by proper body disposal...?
+* Disease Control: Players should be able to use herbs/potions to heal from pest/disease damage.
 
 ## Physics
 >How does the physical universe work?
@@ -26,7 +24,7 @@
 
 ## Objects
 #### Pickup/releasing Objects
-All objects can be interacted with a single keypress.
+All objects can interact with a single keypress.
 * Controller: A
 * Keyboard: E
 
@@ -48,58 +46,58 @@ All objects can be interacted with a single keypress.
 [Start of level] -> [Tutorial] -> [Join game prompt] -> [Countdown timer] -> [Progress counter]
 >wordy explanation on how the above actually works.
 
-* Tutorial dialogue: Simple explanation on theme and how movement mechanics works in this game.
+* Tutorial dialogue: Simple explanation of the theme and how movement mechanics works in this game.
 * Join game prompt: Alerting players to join the game.
 * Countdown timer: Reminding players how much time is left before the level is over.
-* Progress tracker: Same as countdown, except it reminds player how much a task is being completed.
+* Progress tracker: Same as a countdown, except it reminds the player how much a task is being completed.
 
 #### Screen Descriptions
 * Start menu: This is the title screen. 
 [Continue] -> [New game] -> [Options] -> [Quit game]
+
 Players can continue their current playthrough with [Continue] or start a brand new game with [New game]. 
-[Options] would allow players to customise the game's graphical, sound and control input to suit their playstyle.
+[Options] would allow players to customize the game's graphical, sound and control input to suit their playstyle.
 [Quit Game] will terminate the game until the player decides to play the game again.
 
 * Level completion: Also known as game summary or end screen. 
 [3 star win/fail rating criteria] -> [Player/s avatar] -> [Continue] -> [Restart level] -> [Go back]
-This shows up after the player has either completed or failed the level. There's a 3 star rating for how well the players performed on individual takes and other challenges.
+This shows up after the player has either completed or failed the level. There's a 3-star rating for how well the players performed on individual takes and other challenges.
 
-* [Semester 2]Pause menu: Allows players to pause the game until they want to resume.
-> Semester 2: pause menu - > [current score] -> [current task remaining] - > [Players in the game] ->
+* [Semester 2] Pause menu: Allows players to pause the game until they want to resume.
+  * [Pause menu] - > [current score] -> [current task remaining] - > [Players in the game] ->
 
 #### Options Screen
 * Graphics:
 
-* * Resolution scaling
+  * Resolution scaling
+  * Windowed/ Full screen mode.
 
-* * Windowed/ Full screen mode.
-
-* Sound - Allowing players to customise how loud they want game audio to be.
-* * Music / SFX / Master volume control. -
+* Sound - Allowing players to customize how loud they want game audio to be.
+  * Music / SFX / Master volume control. -
 
 * Gameplay:
-- Control input: Keyboard/Controller.
-- Remappable control scheme.
+  * Control input: Keyboard/Controller.
+  * Remappable control scheme.
 
 
 ## Replay and Saving
 ### Replay
-* Early to learn but hard to master. Players are encouraged to experiment with mechanics like the ragdoll physics to complete tasks in new and hilarious ways. There's always going to be an element of uncertainty over precision. 
-Example: By exploiting ragdoll and the instant pickup mechanic, players could throw bodies to each other across the map to complete the objectives faster.
+* Early to learn but hard to master. Players are encouraged to experiment with mechanics like ragdoll physics to complete tasks in new and hilarious ways. There's always going to be an element of uncertainty over precision. 
+Example: By exploiting ragdoll and the instant pickup mechanic, players could throw bodies at each other across the map to complete the objectives faster.
 
 ### Saving
 #### Second semester:
 * Allow multiple save files for different playthroughs.
-* Game progress can be only saved after a successful level completion. If the player fails to complete the level, the level will reset.
+* Game progress can be only saved after successful level completion. If the player fails to complete the level, the level will reset.
 
 
 ## Easter Eggs
-A catalogue of games and pop culture reference that might/might not have influenced the development process of Grave affairs.
+A catalog of games and pop culture reference that might/might not have influenced the development process of Grave affairs.
 
-#### First semester:
+#### Semester 1:
 * Oil lamp - Dishonored
 
-#### Second semester:
+#### Semester 2:
 * Dragon Slayer - Berserk
 * Transistor - Transistor
 * Pure Nail - Hollow Knight
