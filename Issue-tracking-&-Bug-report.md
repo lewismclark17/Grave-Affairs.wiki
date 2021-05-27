@@ -1,7 +1,7 @@
 # Table of Content:
-* ### [Issue tracking](https://github.com/lewismclark17/Grave-Affairs/wiki/Issue-tracking-%26-Bug-report/_edit#-issue-tracking-template )
-* ### [Feature request](https://github.com/lewismclark17/Grave-Affairs/wiki/Issue-tracking-%26-Bug-report/_edit#feature-request-template
-* ### [Bug Report](https://github.com/lewismclark17/Grave-Affairs/wiki/Issue-tracking-&-Bug-report#bug-report)
+* ### [Issue tracking](https://github.com/lewismclark17/Grave-Affairs/wiki/Issue-tracking-&-Bug-report#issue-tracking-1 )
+* ### [Feature request](https://github.com/lewismclark17/Grave-Affairs/wiki/Issue-tracking-&-Bug-report#issue-tracking-1)
+* ### [Bug Report](https://github.com/lewismclark17/Grave-Affairs/wiki/Issue-tracking-&-Bug-report#bug-report-1)
 ***
 
 ## Issue tracking
@@ -26,11 +26,11 @@ The labels are broken down into three main categories.
 * STATUS - Assigned/ Need Testing
 * Priority - Low Mid, High
 * Documentation -
-* Duplicate -
-* Fixed -
-* Help wanted -
-* Invalid -
-* Won't fix -
+* Duplicate - Duplication of an existing bug.
+* Fixed - The bug has been patched.
+* Help wanted - Someone needs to look into this issue.
+* Invalid - This bug doesn't seem right or doesn't exist.
+* Won't fix - Not a feature to be worked on.
 
 #### Feature Request 
 
