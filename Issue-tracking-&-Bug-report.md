@@ -35,8 +35,20 @@ The labels are broken down into three main categories.
 >Explain how we keep track of issues here:
 
 
+```
+
+**Describe the feature**
+-What is this feature request? Explain how it works and why it should be added to the game. (ie. player cosmetics, events, difficulty settings.)
+
+**Type of feature**
+- Is this technical, graphical or both?
+
+```
+
+***
+
 ## Bug report
-If testers and players have encountered bugs during their playthrough. The bug report template is used to to submit both text and screenshots of the bug into the issue tracker.
+If testers and players have encountered bugs during their playthrough. The bug report template is used to submit both text and screenshots of the bug into the issue tracker.
 
 ```
 **Describe the bug**
