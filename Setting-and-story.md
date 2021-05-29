@@ -1,4 +1,6 @@
-**Setting & Time Period** /br
+**Setting & Time Period**
+***
+
 Our game is set in the medieval period in the midst of the black plague aka the 14th century. The assets and overall feel of the game should reflect this time period. Materials used for housing was mostly wood and stone, with furniture made from these materials as well. Steel was used commonly for tools also. During this time period houses were lit with candles, lanterns and torches. 
 The overall feeling for the game should mirror the dreariness of the medieval period but also add our own quirkiness and fun to it. The plague is an incredibly dark period of human history but we are aiming to put a fun twist on that theme and make a light-hearted game that can be enjoyed by a wide audience. A good way to think of this theme is ‘cheerfully grim.’ 
 ‘medieval’ and ‘14th century’ are some good keywords to search when looking for references to design assets from. Don’t feel like you are only able to reference from that era though because sometimes there won’t be sufficient resources, so adapting designs is ok as long as it fits within the game and appears ‘old fashioned.’ Basically, don’t add or create anything that will immediately yank the player out of the setting. 
