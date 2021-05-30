@@ -1,4 +1,5 @@
 [Finished player models.](https://i.imgur.com/eFN0wBh.jpg)
+
 [Early concept art of possible plague doctor designs.](https://imgur.com/pZ40Qel))
 
 ## Character Identity
