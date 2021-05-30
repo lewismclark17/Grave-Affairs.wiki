@@ -1,5 +1,6 @@
-[Early concept art of possible plague doctor designs](https://imgur.com/pZ40Qel))
-(Early concept art of possible plague doctor designs)
+[Finished player models.](https://i.imgur.com/eFN0wBh.jpg)
+[Early concept art of possible plague doctor designs.](https://imgur.com/pZ40Qel))
+
 ## Character Identity
 Our characters are quite minimalistic to match the low poly style of our game. They use simple shapes to represent their form but maintain a nice soft rounded off appearance. In game they are made up of a mask with goggles and a coat, a robe underneath with some arms and gloves. Quite a simple character. The beak and mask make our characters easily recognisable as plague doctors. They have simplified features and limbs, with blob hands, no feet visible in game and their face covered by masks. Their personality is portrayed more so through their attire. 
 
@@ -12,5 +13,4 @@ Some characters wear items such as hats and hoods. This is another method of sho
 Each character has been broken into a colour family to help give it an identity. Simple colours work best for this, we have used yellow, red, blue and green. Using these distinct colour families helps players know exactly which character is theirs and will help with the multiplayer experience when there can be up to 4 characters on a map at once. 
 For metal accents, characters either use silver or gold accents. The warmer gold tone belongs to red and yellow, and the cooler silver belongs to green and blue. Any metal accents on these characters like goggle rims or buttons will be in these colours and will help create more of a cohesive look in the characters. 
  
-![(Early concept showing the distinct colour families for each character and different variations to the design to create different characters.)](https://imgur.com/eFN0wBh)
-(Early concept showing the distinct colour families for each character and different variations to the design to create different characters.)
+[Concept of different colourways and designs for plague doctors.](https://imgur.com/eFN0wBh)
