@@ -1,6 +1,5 @@
-![(Finished character models)](https://imgur.com/L6trIhW)
-(Finished character models)
- ![(Early concept art of possible plague doctor designs)](https://imgur.com/pZ40Qel)
+[https://i.imgur.com/eFN0wBh.jpg](Finished character models)
+[Early concept art of possible plague doctor designs](https://imgur.com/pZ40Qel))
 (Early concept art of possible plague doctor designs)
 ## Character Identity
 Our characters are quite minimalistic to match the low poly style of our game. They use simple shapes to represent their form but maintain a nice soft rounded off appearance. In game they are made up of a mask with goggles and a coat, a robe underneath with some arms and gloves. Quite a simple character. The beak and mask make our characters easily recognisable as plague doctors. They have simplified features and limbs, with blob hands, no feet visible in game and their face covered by masks. Their personality is portrayed more so through their attire. 
